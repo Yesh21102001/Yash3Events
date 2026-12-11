@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
+import Header from "./_components/Header";
+import Footer from "./_components/Footer";
+import WhatsAppFloat from "./_components/WhatsAppFloat";
+import ScrollReveal from "./_components/ScrollReveal";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],
@@ -25,7 +29,13 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${display.variable} ${sans.variable}`}>
-      <body>{children}</body>
+      <body>
+        <Header />
+        <main>{children}</main>
+        <Footer />
+        <WhatsAppFloat />
+        <ScrollReveal />
+      </body>
     </html>
   );
 }
