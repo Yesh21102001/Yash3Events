@@ -5,9 +5,9 @@ import { promises, steps } from "../_lib/content";
 import { stagger } from "../_lib/site";
 
 export const metadata: Metadata = {
-  title: "About us | Maison & Marrow",
+  title: "About us | Yash3Events",
   description:
-    "Independent wedding planners in the Cotswolds. Meet the approach behind Maison & Marrow.",
+    "Independent wedding planners in the Cotswolds. Meet the approach behind Yash3Events.",
 };
 
 export default function About() {
@@ -17,7 +17,7 @@ export default function About() {
         <p className="eyebrow" data-reveal>ABOUT US</p>
         <h1 data-reveal style={stagger(1)}>Planners who listen <em>before we plan.</em></h1>
         <p className="lede" data-reveal style={stagger(2)}>
-          Maison &amp; Marrow is a small, independent studio. We plan weddings that
+          Yash3Events is a small, independent studio. We plan weddings that
           feel like the people in them, calmly and with a great deal of care.
         </p>
       </section>
@@ -34,7 +34,7 @@ export default function About() {
             <p className="eyebrow">OUR STORY</p>
             <h2>Weddings, with the <em>pressure taken off.</em></h2>
             <p>
-              We started Maison &amp; Marrow because the best weddings we had seen
+              We started Yash3Events because the best weddings we had seen
               weren&apos;t the most elaborate. They were the ones where the couple
               looked relaxed, and every detail quietly sounded like them.
             </p>

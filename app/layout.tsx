@@ -22,7 +22,7 @@ const sans = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Maison & Marrow | Wedding Planning",
+  title: "Yash3Events | Wedding Planning",
   description:
     "Thoughtfully planned, beautifully remembered. Wedding planning and coordination in the Cotswolds and beyond.",
 };

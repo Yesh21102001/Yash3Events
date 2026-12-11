@@ -68,7 +68,7 @@ export default function Home() {
                   </textPath>
                 </text>
               </svg>
-              <span>M·M</span>
+              <span>Y3</span>
             </div>
           </div>
         </div>
@@ -201,7 +201,7 @@ export default function Home() {
           We won&apos;t plan our idea of a perfect wedding. We&apos;ll help you make
           yours, then make sure you&apos;re there for every minute of it.
         </blockquote>
-        <p className="quote-credit">MAISON &amp; MARROW <span>·</span> INDEPENDENT PLANNERS</p>
+        <p className="quote-credit">YASH3EVENTS <span>·</span> INDEPENDENT PLANNERS</p>
       </section>
 
       <section className="faq-section" id="faq">

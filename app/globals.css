@@ -179,28 +179,22 @@ em {
 
 .wordmark {
   display: flex;
-  align-items: baseline;
-  gap: 12px;
+  align-items: center;
 }
 
 .wordmark-symbol {
   font-family: var(--font-display);
-  font-size: 1.75rem;
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
   line-height: 1;
   white-space: nowrap;
 }
 
 .wordmark-symbol span,
 .footer-wordmark i {
-  color: var(--gold);
+  color: var(--accent);
   font-style: normal;
-}
-
-.wordmark-name {
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.2em;
-  color: var(--muted);
 }
 
 .main-nav {
@@ -887,8 +881,8 @@ em {
 
 .footer-wordmark {
   font-family: var(--font-display);
-  font-size: 1.5rem;
-  letter-spacing: 0.04em;
+  font-size: 2rem;
+  letter-spacing: 0.01em;
 }
 
 .footer-brand > p {
@@ -1596,7 +1590,6 @@ html.lenis body {
   .faq-section { padding-top: var(--space-6); padding-bottom: var(--space-6); }
   .moments-section { padding-top: var(--space-6); }
 
-  .wordmark-name { display: none; }
 
   .service-grid { grid-template-columns: 1fr; }
   .service-card { min-height: 360px; }

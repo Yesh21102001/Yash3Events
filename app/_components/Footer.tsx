@@ -5,7 +5,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-brand">
-        <Link className="footer-wordmark" href="/">MAISON <i>&amp;</i> MARROW</Link>
+        <Link className="footer-wordmark" href="/">Yash<i>3</i>Events</Link>
         <p>Independent wedding planning.<br />Cotswolds &amp; wherever you take us.</p>
         <div className="social-links">
           <Link href="/contact" aria-label="Instagram">ig</Link>
@@ -32,7 +32,7 @@ export default function Footer() {
         <Link href="/contact">Contact page</Link>
       </div>
       <div className="footer-bottom">
-        <span>© MAISON &amp; MARROW {COPYRIGHT_YEAR}</span>
+        <span>© Yash3Events {COPYRIGHT_YEAR}</span>
         <span>Made with care, always.</span>
         <Link href="/">Privacy policy</Link>
       </div>

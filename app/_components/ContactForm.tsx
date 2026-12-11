@@ -12,7 +12,7 @@ export default function ContactForm() {
     const f = new FormData(e.currentTarget);
     const get = (k: string) => String(f.get(k) ?? "").trim();
     const lines = [
-      "Hello Maison & Marrow, we'd love to chat about our wedding.",
+      "Hello Yash3Events, we'd love to chat about our wedding.",
       "",
       `Names: ${get("names")}`,
       get("date") ? `Date: ${get("date")}` : "",

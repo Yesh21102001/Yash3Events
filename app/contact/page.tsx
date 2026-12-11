@@ -4,7 +4,7 @@ import { faqs } from "../_lib/content";
 import { EMAIL, ENQUIRY_MESSAGE, PHONE_DISPLAY, PHONE_HREF, stagger, waLink } from "../_lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact | Maison & Marrow",
+  title: "Contact | Yash3Events",
   description: "Tell us about your wedding. Message us on WhatsApp, email or phone.",
 };
 

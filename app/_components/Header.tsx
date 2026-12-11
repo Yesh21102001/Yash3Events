@@ -45,9 +45,8 @@ export default function Header() {
 
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}${hidden && !open ? " is-hidden" : ""}`}>
-      <Link className="wordmark" href="/" aria-label="Maison & Marrow home" onClick={close}>
-        <span className="wordmark-symbol">M<span>·</span>M</span>
-        <span className="wordmark-name">MAISON &amp; MARROW</span>
+      <Link className="wordmark" href="/" aria-label="Yash3Events home" onClick={close}>
+        <span className="wordmark-symbol">Yash<span>3</span>Events</span>
       </Link>
 
       <nav className="main-nav" aria-label="Main navigation">
