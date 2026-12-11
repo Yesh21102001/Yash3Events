@@ -12,7 +12,10 @@ export default function Home() {
         <div className="hero-bg" aria-hidden="true" />
         <div className="hero-inner">
           <p className="eyebrow">Wedding planners · The Cotswolds</p>
-          <h1>All the feeling.<br /><em>None of the fuss.</em></h1>
+          <h1>
+            <span className="line"><span>All the feeling.</span></span>
+            <span className="line"><span><em>None of the fuss.</em></span></span>
+          </h1>
           <p className="hero-description">
             A day that feels like the two of you, not a checklist someone else
             wrote. We&apos;ll mind the details and leave room for the good bits.
@@ -69,12 +72,13 @@ export default function Home() {
         <div className="service-grid">
           {services.map((service, index) => (
             <Link
-              className={`service-card ${service.image}`}
+              className="service-card"
               href="/contact"
               key={service.name}
-              data-reveal
+              data-reveal="image"
               style={stagger(index)}
             >
+              <span className={`service-bg ${service.image}`} aria-hidden="true" />
               <span className="service-number">0{index + 1}</span>
               <div className="service-copy">
                 <h3>{service.name}</h3>
@@ -114,7 +118,7 @@ export default function Home() {
             View our portfolio <ArrowRight />
           </Link>
         </div>
-        <div className="featured-gallery" aria-label="A selection of wedding celebrations" data-reveal style={stagger(1)}>
+        <div className="featured-gallery" aria-label="A selection of wedding celebrations" data-reveal="image" style={stagger(1)}>
           <div className="gallery-photo gallery-main" role="img" aria-label="Newlyweds celebrating in a garden" />
           <div className="gallery-photo gallery-side-one" role="img" aria-label="Candlelit outdoor wedding dinner" />
           <div className="gallery-photo gallery-side-two" role="img" aria-label="An elegant wedding table with flowers" />
@@ -133,12 +137,14 @@ export default function Home() {
               role="img"
               aria-label={m.alt}
               key={m.id}
-              data-reveal
-              style={{
-                ...stagger(i % 4),
-                backgroundImage: `url(https://images.unsplash.com/${m.id}?auto=format&fit=crop&w=900&q=80)`,
-              }}
-            />
+              data-reveal="image"
+              style={stagger(i % 4)}
+            >
+              <div
+                className="moment-img"
+                style={{ backgroundImage: `url(https://images.unsplash.com/${m.id}?auto=format&fit=crop&w=900&q=80)` }}
+              />
+            </div>
           ))}
         </div>
       </section>
@@ -169,7 +175,7 @@ export default function Home() {
       </section>
 
       <section className="contact-section">
-        <div className="contact-image" role="img" aria-label="A bride and groom sharing a quiet moment on their wedding day" data-reveal="fade" />
+        <div className="contact-image" role="img" aria-label="A bride and groom sharing a quiet moment on their wedding day" data-reveal="image" />
         <div className="contact-copy" data-reveal style={stagger(1)}>
           <p className="eyebrow">NO BIG PITCH. JUST A CHAT.</p>
           <h2>So, what are<br /><em>you dreaming up?</em></h2>

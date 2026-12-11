@@ -28,7 +28,7 @@ export default function About() {
             className="split-image"
             role="img"
             aria-label="A bride and groom sharing a quiet moment"
-            data-reveal="fade"
+            data-reveal="image"
           />
           <div className="split-copy" data-reveal style={stagger(1)}>
             <p className="eyebrow">OUR STORY</p>

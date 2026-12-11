@@ -5,6 +5,7 @@ import Header from "./_components/Header";
 import Footer from "./_components/Footer";
 import WhatsAppFloat from "./_components/WhatsAppFloat";
 import ScrollReveal from "./_components/ScrollReveal";
+import SmoothScroll from "./_components/SmoothScroll";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
         <WhatsAppFloat />
         <ScrollReveal />
+        <SmoothScroll />
       </body>
     </html>
   );
