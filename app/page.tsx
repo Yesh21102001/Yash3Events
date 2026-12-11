@@ -3,41 +3,86 @@ import { ArrowRight } from "./_components/Icons";
 import { faqs, moments, promises, services, steps } from "./_lib/content";
 import { stagger } from "./_lib/site";
 
-const heroBar = ["Full planning", "Partial planning", "On-the-day coordination"];
+const heroSlides = [
+  "photo-1591604466107-ec97de577aff",
+  "photo-1583939003579-730e3918a45a",
+  "photo-1522673607200-164d1b6ce486",
+];
+
+const marquee = [
+  "Full planning",
+  "Partial planning",
+  "On-the-day coordination",
+  "The Cotswolds & beyond",
+  "Calm, considered, yours",
+];
 
 export default function Home() {
   return (
     <>
       <section className="hero" id="home">
-        <div className="hero-bg" aria-hidden="true" />
-        <div className="hero-inner">
-          <p className="eyebrow">Wedding planners · The Cotswolds</p>
-          <h1>
-            <span className="line"><span>All the feeling.</span></span>
-            <span className="line"><span><em>None of the fuss.</em></span></span>
-          </h1>
-          <p className="hero-description">
-            A day that feels like the two of you, not a checklist someone else
-            wrote. We&apos;ll mind the details and leave room for the good bits.
-          </p>
-          <div className="hero-actions">
-            <Link className="button button-light" href="/contact">
-              Plan your day <ArrowRight />
-            </Link>
-            <Link className="button button-ghost" href="/#services">
-              Our services
-            </Link>
+        <div className="hero-grid">
+          <div className="hero-copy">
+            <p className="eyebrow">Wedding planners · The Cotswolds</p>
+            <h1>
+              <span className="line"><span>All the feeling.</span></span>
+              <span className="line"><span><em>None of the fuss.</em></span></span>
+            </h1>
+            <p className="hero-description">
+              A day that feels like the two of you, not a checklist someone else
+              wrote. We&apos;ll mind the details and leave room for the good bits.
+            </p>
+            <div className="hero-actions">
+              <Link className="button button-dark" href="/contact">
+                Plan your day <ArrowRight />
+              </Link>
+              <Link className="text-link" href="/#services">
+                Explore services <ArrowRight />
+              </Link>
+            </div>
+          </div>
+
+          <div className="hero-visual">
+            <div className="hero-arch" role="img" aria-label="Wedding photographs: a smiling couple, a confetti kiss and a veil in the wind">
+              {heroSlides.map((id) => (
+                <div
+                  className="hero-slide"
+                  key={id}
+                  style={{ backgroundImage: `url(https://images.unsplash.com/${id}?auto=format&fit=crop&w=1000&h=1220&q=85)` }}
+                />
+              ))}
+            </div>
+            <div className="hero-arch-small" role="img" aria-label="A wedding table dressed with flowers" />
+            <div className="hero-badge">
+              <span>Weddings &amp; coordination</span>
+              <strong>The Cotswolds &amp; beyond</strong>
+            </div>
+            <div className="hero-seal" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <path id="seal-circle" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0" />
+                </defs>
+                <text>
+                  <textPath href="#seal-circle" textLength="280" lengthAdjust="spacing">
+                    PLAN · CELEBRATE · REMEMBER ·
+                  </textPath>
+                </text>
+              </svg>
+              <span>M·M</span>
+            </div>
           </div>
         </div>
-        <div className="hero-bar">
-          <ul className="hero-bar-inner">
-            {heroBar.map((item, i) => (
-              <li key={item}>
-                <span>0{i + 1}</span>
-                {item}
-              </li>
+
+        <div className="hero-marquee" aria-hidden="true">
+          <div className="hero-marquee-track">
+            {[0, 1].map((n) => (
+              <ul key={n}>
+                {marquee.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
             ))}
-          </ul>
+          </div>
         </div>
       </section>
 
