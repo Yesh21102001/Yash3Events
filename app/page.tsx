@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "./_components/Icons";
-import { faqs, moments, promises, services, steps } from "./_lib/content";
+import ServiceGrid from "./_components/ServiceGrid";
+import { faqs, moments, promises, steps } from "./_lib/content";
 import { stagger } from "./_lib/site";
 
 const heroSlides = [
@@ -114,24 +115,11 @@ export default function Home() {
           <p className="eyebrow">PICK THE HELP YOU NEED</p>
           <h2>Ways to work <em>together</em></h2>
         </div>
-        <div className="service-grid">
-          {services.map((service, index) => (
-            <Link
-              className="service-card"
-              href="/contact"
-              key={service.name}
-              data-reveal="image"
-              style={stagger(index)}
-            >
-              <span className={`service-bg ${service.image}`} aria-hidden="true" />
-              <span className="service-number">0{index + 1}</span>
-              <div className="service-copy">
-                <h3>{service.name}</h3>
-                <p>{service.detail}</p>
-                <span className="service-link">LEARN MORE <ArrowRight /></span>
-              </div>
-            </Link>
-          ))}
+        <ServiceGrid limit={6} />
+        <div className="services-more" data-reveal>
+          <Link className="button button-dark" href="/services">
+            View all services <ArrowRight />
+          </Link>
         </div>
       </section>
 

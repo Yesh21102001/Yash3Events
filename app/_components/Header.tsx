@@ -8,7 +8,7 @@ import { ENQUIRY_MESSAGE, waLink } from "../_lib/site";
 const links = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/#services", label: "Services" },
+  { href: "/services", label: "Services" },
   { href: "/#moments", label: "Portfolio" },
   { href: "/contact", label: "Contact" },
 ];

@@ -15,15 +15,16 @@ export default function Footer() {
       <div className="footer-column">
         <h2>Explore</h2>
         <Link href="/about">About us</Link>
-        <Link href="/#services">Services</Link>
+        <Link href="/services">Services</Link>
         <Link href="/#moments">Portfolio</Link>
         <Link href="/#faq">FAQ</Link>
       </div>
       <div className="footer-column">
         <h2>Services</h2>
-        <Link href="/#services">Full wedding planning</Link>
-        <Link href="/#services">Partial planning</Link>
-        <Link href="/#services">On-the-day coordination</Link>
+        <Link href="/services">Conferences &amp; product launches</Link>
+        <Link href="/services">Concerts &amp; entertainment</Link>
+        <Link href="/services">Sangeeth &amp; weddings</Link>
+        <Link href="/services">Birthdays &amp; parties</Link>
       </div>
       <div className="footer-column footer-contact">
         <h2>Get in touch</h2>

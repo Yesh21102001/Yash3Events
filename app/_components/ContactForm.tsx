@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { WhatsAppIcon } from "./Icons";
 import { waLink } from "../_lib/site";
+import { services } from "../_lib/content";
 
 export default function ContactForm() {
   const [sent, setSent] = useState(false);
@@ -44,9 +45,9 @@ export default function ContactForm() {
           <label htmlFor="service">Help you need</label>
           <select id="service" name="service" defaultValue="">
             <option value="">Not sure yet</option>
-            <option>Full service planning</option>
-            <option>Partial planning</option>
-            <option>On-the-day coordination</option>
+            {services.map((service) => (
+              <option key={service.name}>{service.name}</option>
+            ))}
           </select>
         </div>
         <div className="field field-wide">

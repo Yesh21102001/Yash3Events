@@ -1,18 +1,63 @@
 export const services = [
   {
-    name: "Full Service Planning",
-    detail: "From first venue visit to the last song of the night.",
-    image: "full-planning",
+    name: "Conferences",
+    detail: "Venues, staging, AV and delegate flow for events that run on time.",
+    image: "svc-conferences",
   },
   {
-    name: "Partial Planning",
-    detail: "You lead the plans; we help tie every loose end.",
-    image: "partial-planning",
+    name: "Concerts",
+    detail: "Stage, sound, lighting and crowd plans for nights people remember.",
+    image: "svc-concerts",
   },
   {
-    name: "On-the-Day Coordination",
-    detail: "A steady pair of hands, from the first guest to the final taxi.",
-    image: "coordination",
+    name: "Infrastructure",
+    detail: "Stages, structures, power and seating, set up safely and on schedule.",
+    image: "svc-infrastructure",
+  },
+  {
+    name: "Product Launches",
+    detail: "A reveal built around your brand, your story and your audience.",
+    image: "svc-product-launches",
+  },
+  {
+    name: "Entertainment",
+    detail: "Performers, shows and acts that keep every guest engaged.",
+    image: "svc-entertainment",
+  },
+  {
+    name: "Live Concerts",
+    detail: "End-to-end live music production, from booking to the final encore.",
+    image: "svc-live-concerts",
+  },
+  {
+    name: "Exhibitions",
+    detail: "Stalls, layouts and visitor flow for trade shows and expos.",
+    image: "svc-exhibitions",
+  },
+  {
+    name: "Promotional Activities",
+    detail: "Brand activations and on-ground campaigns that get people talking.",
+    image: "svc-promotional",
+  },
+  {
+    name: "Get Together Parties",
+    detail: "Reunions and gatherings, relaxed for you and planned to the minute.",
+    image: "svc-get-together",
+  },
+  {
+    name: "Birthday Celebrations",
+    detail: "Themes, décor and entertainment for birthdays of every age.",
+    image: "svc-birthday",
+  },
+  {
+    name: "Sangeeth & Weddings",
+    detail: "From the sangeeth night to the final farewell, every ritual cared for.",
+    image: "svc-weddings",
+  },
+  {
+    name: "Artist Management",
+    detail: "Booking, travel, riders and schedules for artists and performers.",
+    image: "svc-artist-management",
   },
 ];
 
