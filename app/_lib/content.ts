@@ -132,3 +132,31 @@ export const moments = [
   { id: "photo-1529636798458-92182e662485", alt: "A floral arch draped in soft fabric", cls: "moment-g" },
   { id: "photo-1606800052052-a08af7148866", alt: "Two gold wedding rings resting together", cls: "moment-h" },
 ];
+
+export const navalEvents = [
+  {
+    id: "photo-1567899378494-47b22a2ae96a",
+    title: "Yacht celebrations",
+    detail: "Intimate parties, proposals and receptions aboard a private yacht.",
+    alt: "A white luxury yacht anchored on clear blue water",
+  },
+  {
+    id: "photo-1540946485063-a40da27545f8",
+    title: "Sailing day events",
+    detail: "Relaxed days under sail for families, friends and teams.",
+    alt: "A sailboat with white sails on open blue sea",
+  },
+  {
+    id: "photo-1503803548695-c2a7b4a5b875",
+    title: "Sunset waterfront dinners",
+    detail: "Golden-hour dinners and gatherings right at the water's edge.",
+    alt: "A glowing orange sunset over calm sea",
+  },
+];
+
+export const navalTags = [
+  "Nautical décor",
+  "Navy & white themes",
+  "Harbour & marina venues",
+  "Sunset cruises",
+];

@@ -1,11 +1,12 @@
 import Link from "next/link";
+import Logo from "./Logo";
 import { COPYRIGHT_YEAR, EMAIL, PHONE_DISPLAY, PHONE_HREF } from "../_lib/site";
 
 export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-brand">
-        <Link className="footer-wordmark" href="/">Yash<i>3</i>Events</Link>
+        <Link className="footer-wordmark" href="/"><Logo /></Link>
         <p>Independent wedding planning.<br />Cotswolds &amp; wherever you take us.</p>
         <div className="social-links">
           <Link href="/contact" aria-label="Instagram">ig</Link>

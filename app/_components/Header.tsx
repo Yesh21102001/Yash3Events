@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Logo from "./Logo";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ENQUIRY_MESSAGE, waLink } from "../_lib/site";
@@ -46,7 +47,7 @@ export default function Header() {
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}${hidden && !open ? " is-hidden" : ""}`}>
       <Link className="wordmark" href="/" aria-label="Yash3Events home" onClick={close}>
-        <span className="wordmark-symbol">Yash<span>3</span>Events</span>
+        <Logo />
       </Link>
 
       <nav className="main-nav" aria-label="Main navigation">
