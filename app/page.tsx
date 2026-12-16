@@ -152,9 +152,9 @@ export default function Home() {
           </Link>
         </div>
         <div className="featured-gallery" aria-label="A selection of wedding celebrations" data-reveal="image" style={stagger(1)}>
-          <div className="gallery-photo gallery-main" role="img" aria-label="Newlyweds celebrating in a garden" />
-          <div className="gallery-photo gallery-side-one" role="img" aria-label="Candlelit outdoor wedding dinner" />
-          <div className="gallery-photo gallery-side-two" role="img" aria-label="An elegant wedding table with flowers" />
+          <div className="gallery-photo gallery-main" role="img" aria-label="OP Trident 2026 entrance and red carpet" />
+          <div className="gallery-photo gallery-side-one" role="img" aria-label="OP Trident 2026 illuminated stage entrance" />
+          <div className="gallery-photo gallery-side-two" role="img" aria-label="OP Trident 2026 branded event backdrop" />
         </div>
       </section>
 
