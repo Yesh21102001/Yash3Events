@@ -16,7 +16,7 @@ export const waLink = (message: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
 export const ENQUIRY_MESSAGE =
-  "Hello Yash3Events, we'd love to chat about our wedding.";
+  "Hello Yash3Events, we'd love to discuss an upcoming event.";
 
 /** Sets the stagger index used by the scroll-reveal CSS. */
 export const stagger = (i: number) => ({ "--i": i }) as CSSProperties;

@@ -64,57 +64,57 @@ export const services = [
 export const promises = [
   {
     icon: "01",
-    title: "Your taste, not a template",
-    description: "We start with what you love, not a look we saw online.",
+    title: "A clear brief",
+    description: "We ask who is coming, what you want to achieve and how much you want to spend.",
   },
   {
     icon: "02",
-    title: "One familiar face",
-    description: "You work directly with the planner who knows your day.",
+    title: "One point of contact",
+    description: "Your planner coordinates the venue, suppliers and production crew.",
   },
   {
     icon: "03",
-    title: "A plan with breathing room",
-    description: "The essentials are covered. The lovely surprises can happen.",
+    title: "Time for rehearsals",
+    description: "We schedule setup, sound checks and rehearsals before guests arrive.",
   },
   {
     icon: "04",
-    title: "Calm on the day",
-    description: "We handle the timings. You get to be in the photographs.",
+    title: "On-site coordination",
+    description: "We brief the crew and adjust timings when plans change.",
   },
 ];
 
 export const steps = [
   {
     title: "A first conversation",
-    description: "A relaxed call to hear your ideas, your date and what matters most.",
+    description: "Tell us the event type, date, location and expected attendance.",
   },
   {
     title: "A plan that fits",
-    description: "We shape a clear scope, timeline and budget around the two of you.",
+    description: "We agree on the services, schedule and budget with you.",
   },
   {
-    title: "The details, handled",
-    description: "Venues, suppliers and schedules are booked, checked and kept on track.",
+    title: "Venue and production",
+    description: "We confirm the layout, book suppliers and prepare a running order.",
   },
   {
-    title: "Your day, unhurried",
-    description: "We run the day itself so you can simply be there for it.",
+    title: "Event day",
+    description: "We coordinate setup, guest arrivals, performances and pack-down.",
   },
 ];
 
 export const faqs = [
   {
     q: "How far ahead should we get in touch?",
-    a: "Ideally 9–12 months before the day, but we have helped couples with far less. Get in touch and we will tell you honestly what is possible.",
+    a: "Contact us as soon as you have a date or a rough timeframe. Large exhibitions and concerts need more preparation for venues, staging and performers.",
   },
   {
-    q: "Do you only work in the Cotswolds?",
-    a: "The Cotswolds is home, but we travel. Tell us where you are dreaming of and we will take it from there.",
+    q: "What kinds of events do you organise?",
+    a: "We organise conferences, exhibitions, product launches, promotional campaigns, concerts and naval base events. We also plan birthdays, get-togethers, sangeeths and weddings.",
   },
   {
-    q: "Can we hire you for just the wedding day?",
-    a: "Yes. Our on-the-day coordination covers timings, suppliers and guests so you can relax.",
+    q: "Can you help with just one part of our event?",
+    a: "Yes. You can ask us about stage construction, sound and lighting, exhibition stalls, artist bookings or entertainment.",
   },
   {
     q: "How is pricing worked out?",
@@ -123,14 +123,46 @@ export const faqs = [
 ];
 
 export const moments = [
-  { id: "photo-1522673607200-164d1b6ce486", alt: "A bride and groom in a windswept veil, in black and white", cls: "moment-a" },
-  { id: "photo-1465495976277-4387d4b0b4c6", alt: "Clasped hands with wedding rings and a peach bouquet", cls: "moment-b" },
-  { id: "photo-1519741497674-611481863552", alt: "A bouquet held beside a groom in a suit", cls: "moment-c" },
-  { id: "photo-1469371670807-013ccf25f16a", alt: "A garden aisle lined with flower arrangements", cls: "moment-d" },
-  { id: "photo-1460978812857-470ed1c77af0", alt: "Two chairs dressed with flowers on a lawn", cls: "moment-e" },
-  { id: "photo-1525258946800-98cfd641d0de", alt: "A peach and white rose bridal bouquet", cls: "moment-f" },
-  { id: "photo-1529636798458-92182e662485", alt: "A floral arch draped in soft fabric", cls: "moment-g" },
-  { id: "photo-1606800052052-a08af7148866", alt: "Two gold wedding rings resting together", cls: "moment-h" },
+  {
+    "src": "/images/portfolio-auditorium.webp",
+    "alt": "Rows of seats facing a stage under a draped canopy",
+    "cls": "moment-a"
+  },
+  {
+    "src": "/images/portfolio-floral-frame.webp",
+    "alt": "Floral photo booth with nautical props",
+    "cls": "moment-b"
+  },
+  {
+    "src": "/images/portfolio-light-tunnel.webp",
+    "alt": "Blue LED entrance tunnel",
+    "cls": "moment-c"
+  },
+  {
+    "src": "/images/portfolio-reception.webp",
+    "alt": "Black and gold reception décor",
+    "cls": "moment-d"
+  },
+  {
+    "src": "/images/portfolio-stage.webp",
+    "alt": "Stage lights above a red carpet",
+    "cls": "moment-e"
+  },
+  {
+    "src": "/images/portfolio-league-entry.webp",
+    "alt": "Branded entrance to a pickleball event",
+    "cls": "moment-f"
+  },
+  {
+    "src": "/images/portfolio-suryodaya-entrance.webp",
+    "alt": "Suryodaya 26 entrance with a purple naval arch and a red carpet leading into an illuminated tunnel",
+    "cls": "moment-g"
+  },
+  {
+    "src": "/images/portfolio-auction.webp",
+    "alt": "Banquet tables at a league event",
+    "cls": "moment-h"
+  }
 ];
 
 export const navalEvents = [

@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="footer-brand">
         <Link className="footer-wordmark" href="/"><Logo /></Link>
-        <p>Independent wedding planning.<br />Cotswolds &amp; wherever you take us.</p>
+        <p>Event management, exhibitions<br />and live entertainment.</p>
         <div className="social-links">
           <Link href="/contact" aria-label="Instagram">ig</Link>
           <Link href="/contact" aria-label="Pinterest">p</Link>
@@ -24,6 +24,7 @@ export default function Footer() {
         <h2>Services</h2>
         <Link href="/services">Conferences &amp; product launches</Link>
         <Link href="/services">Concerts &amp; entertainment</Link>
+        <Link href="/services">Exhibitions &amp; promotions</Link>
         <Link href="/services">Sangeeth &amp; weddings</Link>
         <Link href="/services">Birthdays &amp; parties</Link>
       </div>

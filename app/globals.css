@@ -337,6 +337,10 @@ em {
   opacity: 0;
 }
 
+.hero-arch-small .hero-slide {
+  object-fit: cover;
+}
+
 .hero-slide:first-child {
   opacity: 1;
 }
@@ -347,7 +351,6 @@ em {
   width: 40%;
   aspect-ratio: 1 / 1.3;
   border: 8px solid var(--paper);
-  background: url("https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&h=800&q=85") center / cover;
   box-shadow: 0 18px 40px rgba(43, 40, 37, 0.14);
   translate: 0 calc(var(--scroll-y, 0) * -0.05px);
 }
@@ -474,10 +477,10 @@ em {
 }
 
 @keyframes slide-cycle {
-  0% { opacity: 0; transform: scale(1.12); }
-  6% { opacity: 1; }
-  33% { opacity: 1; transform: scale(1); }
-  39% { opacity: 0; transform: scale(1); }
+  0% { opacity: 0; transform: scale(1.04); }
+  5% { opacity: 1; }
+  25% { opacity: 1; transform: scale(1); }
+  30% { opacity: 0; transform: scale(1); }
   100% { opacity: 0; transform: scale(1.12); }
 }
 
@@ -510,12 +513,13 @@ em {
   }
 
   .hero-slide {
-    animation: slide-cycle 21s ease-in-out infinite both;
+    animation: slide-cycle 28s ease-in-out infinite both;
   }
 
-  .hero-slide:nth-child(1) { animation-delay: 0s; }
-  .hero-slide:nth-child(2) { animation-delay: 7s; }
-  .hero-slide:nth-child(3) { animation-delay: 14s; }
+  .hero-slide:nth-child(1) { animation-delay: -1.5s; }
+  .hero-slide:nth-child(2) { animation-delay: 5.5s; }
+  .hero-slide:nth-child(3) { animation-delay: 12.5s; }
+  .hero-slide:nth-child(4) { animation-delay: 19.5s; }
 
   .hero-arch-small {
     animation: pop-in 1.2s var(--ease-out) 1s both;
@@ -795,16 +799,14 @@ em {
 }
 
 .moment {
+  position: relative;
   overflow: hidden;
   border-radius: var(--radius);
   background-color: var(--surface);
 }
 
 .moment-img {
-  width: 100%;
-  height: 100%;
-  background-position: center;
-  background-size: cover;
+  object-fit: cover;
   transition: transform 1.4s var(--ease-out);
 }
 

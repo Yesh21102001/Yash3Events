@@ -22,9 +22,9 @@ const sans = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Yash3Events | Wedding Planning",
+  title: "Yash3Events | Event Management, Exhibitions & Live Shows",
   description:
-    "Thoughtfully planned, beautifully remembered. Wedding planning and coordination in the Cotswolds and beyond.",
+    "Yash3Events plans and produces conferences, exhibitions, product launches, concerts, naval base events, weddings and private celebrations.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
