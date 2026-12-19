@@ -1721,6 +1721,33 @@ html.lenis body {
   .footer-brand { grid-column: 1 / -1; }
 }
 
+@media (max-width: 640px) {
+  .featured-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+    padding-block: var(--space-5);
+  }
+
+  .featured-copy .button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .featured-gallery {
+    height: auto;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    gap: 12px;
+  }
+
+  .gallery-photo { aspect-ratio: 3 / 2; }
+  .gallery-main {
+    grid-row: auto;
+    aspect-ratio: 5 / 4;
+  }
+  .gallery-photo:last-child { aspect-ratio: 16 / 9; }
+}
+
 @media (max-width: 520px) {
   .site-header { height: 68px; }
   .hero h1 { font-size: clamp(2.75rem, 13vw, 3.5rem); }

@@ -159,7 +159,7 @@ export default function Home() {
               src="/images/trident-entrance.webp"
               alt="Palm-lined red carpet at the OP Trident Nite 2026 entrance"
               fill
-              sizes="(max-width: 800px) 51vw, (max-width: 1364px) 30vw, 374px"
+              sizes="(max-width: 640px) 88vw, (max-width: 800px) 51vw, (max-width: 1364px) 30vw, 374px"
             />
           </div>
           <div className="gallery-photo">
@@ -167,7 +167,7 @@ export default function Home() {
               src="/images/sahara-milan.webp"
               alt="Floral photo booth for Annual Sahara Milan 2026, Eastern Region"
               fill
-              sizes="(max-width: 800px) 38vw, (max-width: 1364px) 22vw, 277px"
+              sizes="(max-width: 640px) 88vw, (max-width: 800px) 38vw, (max-width: 1364px) 22vw, 277px"
             />
           </div>
           <div className="gallery-photo">
@@ -175,7 +175,7 @@ export default function Home() {
               src="/images/nautical-booth.webp"
               alt="Nautical photo booth with a white scooter, sailing ship and lighthouse"
               fill
-              sizes="(max-width: 800px) 38vw, (max-width: 1364px) 22vw, 277px"
+              sizes="(max-width: 640px) 88vw, (max-width: 800px) 38vw, (max-width: 1364px) 22vw, 277px"
             />
           </div>
         </div>
