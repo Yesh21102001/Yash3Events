@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "./_components/Icons";
 import ServiceGrid from "./_components/ServiceGrid";
@@ -141,20 +142,42 @@ export default function Home() {
 
       <section className="featured-section" id="weddings">
         <div className="featured-copy" data-reveal>
-          <p className="eyebrow">FROM THE PHOTO ALBUM</p>
-          <h2>The days we<br /><em>still talk about.</em></h2>
+          <p className="eyebrow">NAVAL BASE EVENTS</p>
+          <h2>Bringing naval<br /><em>families together.</em></h2>
           <p>
-            Garden vows, long tables, a dance floor that stayed full. A few
-            glimpses of celebrations, each one its own kind of lovely.
+            We plan and set up events at naval bases, from Diwali celebrations
+            to formal receptions. We design the entrance, lighting and décor
+            to suit the occasion and the people gathering there.
           </p>
           <Link className="button button-dark" href="/#moments">
             View our portfolio <ArrowRight />
           </Link>
         </div>
-        <div className="featured-gallery" aria-label="A selection of wedding celebrations" data-reveal="image" style={stagger(1)}>
-          <div className="gallery-photo gallery-main" role="img" aria-label="Newlyweds celebrating in a garden" />
-          <div className="gallery-photo gallery-side-one" role="img" aria-label="Candlelit outdoor wedding dinner" />
-          <div className="gallery-photo gallery-side-two" role="img" aria-label="An elegant wedding table with flowers" />
+        <div className="featured-gallery" aria-label="Naval event entrance and photo booths" data-reveal="image" style={stagger(1)}>
+          <div className="gallery-photo gallery-main">
+            <Image
+              src="/images/trident-entrance.webp"
+              alt="Palm-lined red carpet at the OP Trident Nite 2026 entrance"
+              fill
+              sizes="(max-width: 800px) 51vw, (max-width: 1364px) 30vw, 374px"
+            />
+          </div>
+          <div className="gallery-photo">
+            <Image
+              src="/images/sahara-milan.webp"
+              alt="Floral photo booth for Annual Sahara Milan 2026, Eastern Region"
+              fill
+              sizes="(max-width: 800px) 38vw, (max-width: 1364px) 22vw, 277px"
+            />
+          </div>
+          <div className="gallery-photo">
+            <Image
+              src="/images/nautical-booth.webp"
+              alt="Nautical photo booth with a white scooter, sailing ship and lighthouse"
+              fill
+              sizes="(max-width: 800px) 38vw, (max-width: 1364px) 22vw, 277px"
+            />
+          </div>
         </div>
       </section>
 
