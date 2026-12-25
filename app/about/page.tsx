@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "../_components/Icons";
 import { promises, steps } from "../_lib/content";
@@ -23,10 +24,13 @@ export default function About() {
 
       <section className="section">
         <div className="split">
-          <div
+          <Image
             className="split-image"
-            role="img"
-            aria-label="A bride and groom sharing a quiet moment"
+            src="/images/about-suryodaya.webp"
+            width={3840}
+            height={2880}
+            sizes="(max-width: 800px) 100vw, 50vw"
+            alt="Suryodaya event stage with a sunset LED backdrop under red and gold drapes"
             data-reveal="image"
           />
           <div className="split-copy" data-reveal style={stagger(1)}>

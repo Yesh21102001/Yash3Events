@@ -1495,9 +1495,10 @@ html.lenis body {
 }
 
 .split-image {
-  min-height: 560px;
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: var(--radius);
-  background: url("https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=1200&q=85") center 42% / cover;
 }
 
 .split-copy p:not(.eyebrow) {
@@ -1728,7 +1729,6 @@ html.lenis body {
 
   .featured-section { grid-template-columns: 1fr; }
   .split, .contact-layout { grid-template-columns: 1fr; }
-  .split-image { min-height: 400px; }
   .values-section, .about-process { padding-top: var(--space-6); padding-bottom: var(--space-6); }
   .page-hero { padding-top: var(--space-6); }
   .featured-gallery { height: 360px; }
@@ -1784,7 +1784,6 @@ html.lenis body {
   .contact-form-wrap { padding: var(--space-3) var(--space-2); }
   .form-grid { grid-template-columns: 1fr; }
   .page-hero { padding-top: var(--space-6); padding-bottom: var(--space-5); }
-  .split-image { min-height: 320px; }
   .cta-band { padding: var(--space-6) var(--gutter); }
   .button { letter-spacing: 0.08em; padding: 12px var(--space-2); }
   .process-grid { grid-template-columns: 1fr; }
