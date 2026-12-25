@@ -51,9 +51,10 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© Yash3Events {COPYRIGHT_YEAR}</span>
-        <span>Made with care, always.</span>
-        <Link href="/">Privacy policy</Link>
+        <span>
+          © Yash3Events {COPYRIGHT_YEAR} | Design and developed by{" "}
+          <a className="footer-credit" href="https://hosthive.online" target="_blank" rel="noopener noreferrer">Host Hive</a>
+        </span>
       </div>
     </footer>
   );
