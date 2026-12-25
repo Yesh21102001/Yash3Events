@@ -670,18 +670,18 @@ em {
   margin-top: var(--space-5);
 }
 
-.svc-conferences { background-image: url("https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=85"); }
-.svc-concerts { background-image: url("https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=85"); }
-.svc-infrastructure { background-image: url("https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=85"); }
-.svc-product-launches { background-image: url("https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1000&q=85"); }
-.svc-entertainment { background-image: url("https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=85"); }
-.svc-live-concerts { background-image: url("https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=1000&q=85"); }
-.svc-exhibitions { background-image: url("https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=1000&q=85"); }
-.svc-promotional { background-image: url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=85"); }
-.svc-get-together { background-image: url("https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1000&q=85"); }
-.svc-birthday { background-image: url("https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=85"); }
-.svc-weddings { background-image: url("https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1000&q=85"); }
-.svc-artist-management { background-image: url("https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1000&q=85"); }
+.svc-conferences { background-image: url("/images/service-conferences.webp"); }
+.svc-concerts { background-image: url("/images/service-concerts.webp"); }
+.svc-infrastructure { background-image: url("/images/service-infrastructure.webp"); }
+.svc-product-launches { background-image: url("/images/service-product-launches.webp"); }
+.svc-entertainment { background-image: url("/images/service-entertainment.webp"); }
+.svc-live-concerts { background-image: url("/images/service-live-concerts.webp"); }
+.svc-exhibitions { background-image: url("/images/service-exhibitions.webp"); }
+.svc-promotional { background-image: url("/images/service-promotional.webp"); }
+.svc-get-together { background-image: url("/images/service-get-together.webp"); }
+.svc-birthday { background-image: url("/images/service-birthday.webp"); }
+.svc-weddings { background-image: url("/images/service-weddings.webp"); }
+.svc-artist-management { background-image: url("/images/service-artist-management.webp"); }
 
 .service-number,
 .service-copy {
@@ -880,7 +880,7 @@ em {
 
 .contact-image {
   min-height: 520px;
-  background: url("https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=1200&q=85") center 42% / cover;
+  background: url("/images/portfolio-reception.webp") center 42% / cover;
 }
 
 .contact-copy {

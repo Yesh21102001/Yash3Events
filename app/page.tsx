@@ -242,7 +242,7 @@ export default function Home() {
       </section>
 
       <section className="contact-section">
-        <div className="contact-image" role="img" aria-label="A bride and groom sharing a quiet moment on their wedding day" data-reveal="image" />
+        <div className="contact-image" role="img" aria-label="A decorated banquet hall set up for an event" data-reveal="image" />
         <div className="contact-copy" data-reveal style={stagger(1)}>
           <p className="eyebrow">GET IN TOUCH</p>
           <h2>What are you<br /><em>planning?</em></h2>
