@@ -7,7 +7,7 @@ import { stagger } from "../_lib/site";
 export const metadata: Metadata = {
   title: "About us | Yash3Events",
   description:
-    "Independent wedding planners in the Cotswolds. Meet the approach behind Yash3Events.",
+    "Meet the team behind Yash3Events and see how we plan conferences, live shows, exhibitions and family celebrations.",
 };
 
 export default function About() {
@@ -15,10 +15,9 @@ export default function About() {
     <>
       <section className="page-hero">
         <p className="eyebrow" data-reveal>ABOUT US</p>
-        <h1 data-reveal style={stagger(1)}>Planners who listen <em>before we plan.</em></h1>
+        <h1 data-reveal style={stagger(1)}>One team, <em>many kinds of events.</em></h1>
         <p className="lede" data-reveal style={stagger(2)}>
-          Yash3Events is a small, independent studio. We plan weddings that
-          feel like the people in them, calmly and with a great deal of care.
+          We work with businesses, performers, naval communities and families to plan events and manage production on site.
         </p>
       </section>
 
@@ -31,17 +30,13 @@ export default function About() {
             data-reveal="image"
           />
           <div className="split-copy" data-reveal style={stagger(1)}>
-            <p className="eyebrow">OUR STORY</p>
-            <h2>Weddings, with the <em>pressure taken off.</em></h2>
+            <p className="eyebrow">BEHIND THE SCENES</p>
+            <h2>Planning around <em>your audience.</em></h2>
             <p>
-              We started Yash3Events because the best weddings we had seen
-              weren&apos;t the most elaborate. They were the ones where the couple
-              looked relaxed, and every detail quietly sounded like them.
+              At a product launch, we plan the reveal around what guests need to see and hear. At an exhibition, we arrange stalls so visitors can find their way and stop for a conversation.
             </p>
             <p>
-              So that&apos;s how we work. We begin with what you love, build a plan
-              with room to breathe, and handle the logistics so you can enjoy your
-              own day.
+              For a sangeeth, a live concert or a birthday party, we work with performers, check the sound and lighting, and coordinate each entrance with the people backstage.
             </p>
             <Link className="button button-dark" href="/contact">
               Start a conversation <ArrowRight />
@@ -69,7 +64,7 @@ export default function About() {
       <section className="process-section about-process">
         <div className="section-title" data-reveal>
           <p className="eyebrow">THE PROCESS</p>
-          <h2>Four steps, <em>no surprises</em></h2>
+          <h2>How we <em>plan your event</em></h2>
         </div>
         <ol className="process-grid">
           {steps.map((s, i) => (
@@ -85,7 +80,7 @@ export default function About() {
       <section className="cta-band" data-reveal>
         <p className="eyebrow">LET&apos;S TALK</p>
         <h2>Ready when <em>you are.</em></h2>
-        <p>Tell us your date and a feeling. We&apos;ll take it from there.</p>
+        <p>Tell us about your audience, venue and preferred date.</p>
         <Link className="button button-light" href="/contact">
           Get in touch <ArrowRight />
         </Link>

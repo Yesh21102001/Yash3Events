@@ -5,18 +5,20 @@ import type { CSSProperties } from "react";
  * Country code + number, digits only (no +, spaces or dashes).
  * Example (UK): "447911123456"
  */
-export const WHATSAPP_NUMBER = "441234567890";
+export const WHATSAPP_NUMBER = "919390333310";
 
 export const COPYRIGHT_YEAR = 2026;
-export const EMAIL = "hello@yash3events.com";
-export const PHONE_DISPLAY = "+44 (0) 1234 567 890";
-export const PHONE_HREF = "tel:+441234567890";
+export const EMAIL = "yash3events@gmail.com";
+export const PHONE_NUMBERS = [
+  { display: "9390333310", href: "tel:+919390333310" },
+  { display: "9395333310", href: "tel:+919395333310" },
+];
 
 export const waLink = (message: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
 export const ENQUIRY_MESSAGE =
-  "Hello Yash3Events, we'd love to chat about our wedding.";
+  "Hello Yash3Events, we'd love to discuss an upcoming event.";
 
 /** Sets the stagger index used by the scroll-reveal CSS. */
 export const stagger = (i: number) => ({ "--i": i }) as CSSProperties;

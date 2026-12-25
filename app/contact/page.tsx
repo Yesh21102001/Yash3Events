@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import ContactForm from "../_components/ContactForm";
 import { faqs } from "../_lib/content";
-import { EMAIL, ENQUIRY_MESSAGE, PHONE_DISPLAY, PHONE_HREF, stagger, waLink } from "../_lib/site";
+import { EMAIL, ENQUIRY_MESSAGE, PHONE_NUMBERS, stagger, waLink } from "../_lib/site";
 
 export const metadata: Metadata = {
   title: "Contact | Yash3Events",
-  description: "Tell us about your wedding. Message us on WhatsApp, email or phone.",
+  description: "Tell us about your event. Message us on WhatsApp, email or phone.",
 };
 
 export default function Contact() {
@@ -13,10 +14,9 @@ export default function Contact() {
     <>
       <section className="page-hero">
         <p className="eyebrow" data-reveal>CONTACT</p>
-        <h1 data-reveal style={stagger(1)}>Tell us what you&apos;re <em>dreaming up.</em></h1>
+        <h1 data-reveal style={stagger(1)}>Tell us about <em>your event.</em></h1>
         <p className="lede" data-reveal style={stagger(2)}>
-          No big pitch. Share what you know so far, even if it&apos;s only a date
-          and a feeling, and we&apos;ll take it from there.
+          Share your preferred date, location and guest count. If you’re still exploring options, tell us what you have in mind.
         </p>
       </section>
 
@@ -37,11 +37,18 @@ export default function Contact() {
               </li>
               <li>
                 <span>Phone</span>
-                <a href={PHONE_HREF}>{PHONE_DISPLAY}</a>
+                <div>
+                  {PHONE_NUMBERS.map((phone, index) => (
+                    <Fragment key={phone.display}>
+                      {index > 0 ? ", " : ""}
+                      <a href={phone.href}>{phone.display}</a>
+                    </Fragment>
+                  ))}
+                </div>
               </li>
               <li>
-                <span>Based in</span>
-                The Cotswolds, travelling anywhere
+                <span>Address</span>
+                Kothapalem S.No_107, p kothapalem, Madhuravada, Andhra Pradesh 530048
               </li>
             </ul>
           </aside>

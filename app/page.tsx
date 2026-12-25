@@ -1,22 +1,13 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "./_components/Icons";
 import ServiceGrid from "./_components/ServiceGrid";
-import { faqs, moments, promises, steps } from "./_lib/content";
+import { faqs, moments, promises, services, steps } from "./_lib/content";
 import { stagger } from "./_lib/site";
 
-const heroSlides = [
-  "photo-1591604466107-ec97de577aff",
-  "photo-1583939003579-730e3918a45a",
-  "photo-1522673607200-164d1b6ce486",
-];
+const heroSlides = ["portfolio-suryodaya-entrance", "led-entrance", "gold-reception", "portfolio-stage"];
 
-const marquee = [
-  "Full planning",
-  "Partial planning",
-  "On-the-day coordination",
-  "The Cotswolds & beyond",
-  "Calm, considered, yours",
-];
+const marquee = services.map((service) => service.name);
 
 export default function Home() {
   return (
@@ -24,18 +15,17 @@ export default function Home() {
       <section className="hero" id="home">
         <div className="hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">Wedding planners · The Cotswolds</p>
+            <p className="eyebrow">Event management &amp; production</p>
             <h1>
-              <span className="line"><span>All the feeling.</span></span>
-              <span className="line"><span><em>None of the fuss.</em></span></span>
+              <span className="line"><span>Your event,</span></span>
+              <span className="line"><span><em>start to finish.</em></span></span>
             </h1>
             <p className="hero-description">
-              A day that feels like the two of you, not a checklist someone else
-              wrote. We&apos;ll mind the details and leave room for the good bits.
+              We plan conferences, exhibitions, concerts and celebrations. Our team handles everything from venue layouts and stage lighting to artist bookings and guest arrivals.
             </p>
             <div className="hero-actions">
               <Link className="button button-dark" href="/contact">
-                Plan your day <ArrowRight />
+                Plan your event <ArrowRight />
               </Link>
               <Link className="text-link" href="/#services">
                 Explore services <ArrowRight />
@@ -44,19 +34,33 @@ export default function Home() {
           </div>
 
           <div className="hero-visual">
-            <div className="hero-arch" role="img" aria-label="Wedding photographs: a smiling couple, a confetti kiss and a veil in the wind">
+            <div className="hero-arch" role="img" aria-label="Suryodaya entrance, LED tunnel, reception tables and concert stage">
               {heroSlides.map((id) => (
                 <div
                   className="hero-slide"
                   key={id}
-                  style={{ backgroundImage: `url(https://images.unsplash.com/${id}?auto=format&fit=crop&w=1000&h=1220&q=85)` }}
+                  style={{ backgroundImage: `url(/images/${id}.webp)` }}
                 />
               ))}
             </div>
-            <div className="hero-arch-small" role="img" aria-label="A wedding table dressed with flowers" />
+            <div className="hero-arch-small" aria-hidden="true">
+              {heroSlides.map((_, index) => {
+                const id = heroSlides[(index + 2) % heroSlides.length];
+                return (
+                  <Image
+                    key={id}
+                    className="hero-slide"
+                    src={`/images/${id}.webp`}
+                    alt=""
+                    fill
+                    sizes="184px"
+                  />
+                );
+              })}
+            </div>
             <div className="hero-badge">
-              <span>Weddings &amp; coordination</span>
-              <strong>The Cotswolds &amp; beyond</strong>
+              <span>Yash3 Events</span>
+              <strong>Events &amp; Exhibitions</strong>
             </div>
             <div className="hero-seal" aria-hidden="true">
               <svg viewBox="0 0 120 120">
@@ -89,11 +93,10 @@ export default function Home() {
 
       <section className="promise-section" id="about">
         <div data-reveal>
-          <p className="eyebrow">A NOTE ON HOW WE WORK</p>
-          <h2>A good day isn&apos;t <em>a performance.</em></h2>
+          <p className="eyebrow">HOW WE WORK</p>
+          <h2>It starts with <em>your audience.</em></h2>
           <p className="promise-intro">
-            It should feel like your people, your place, your pace. We&apos;ll help
-            you make the decisions that matter, then take the running order off your hands.
+            At a conference, delegates need a clear route from registration to their seats. At a concert, everyone wants a good view of the stage. We plan each space around the people using it.
           </p>
         </div>
         <div className="promise-grid">
@@ -112,8 +115,8 @@ export default function Home() {
 
       <section className="services-section" id="services">
         <div className="section-title" data-reveal>
-          <p className="eyebrow">PICK THE HELP YOU NEED</p>
-          <h2>Ways to work <em>together</em></h2>
+          <p className="eyebrow">OUR SERVICES</p>
+          <h2>What we <em>do</em></h2>
         </div>
         <ServiceGrid limit={6} />
         <div className="services-more" data-reveal>
@@ -126,7 +129,7 @@ export default function Home() {
       <section className="process-section" id="process">
         <div className="section-title" data-reveal>
           <p className="eyebrow">HOW IT WORKS</p>
-          <h2>From hello to <em>happily ever after</em></h2>
+          <h2>From the first call to <em>event day</em></h2>
         </div>
         <ol className="process-grid">
           {steps.map((step, index) => (
@@ -141,27 +144,49 @@ export default function Home() {
 
       <section className="featured-section" id="weddings">
         <div className="featured-copy" data-reveal>
-          <p className="eyebrow">FROM THE PHOTO ALBUM</p>
-          <h2>The days we<br /><em>still talk about.</em></h2>
+          <p className="eyebrow">NAVAL BASE EVENTS</p>
+          <h2>Bringing naval<br /><em>families together.</em></h2>
           <p>
-            Garden vows, long tables, a dance floor that stayed full. A few
-            glimpses of celebrations, each one its own kind of lovely.
+            We plan and set up events at naval bases, from Diwali celebrations
+            to formal receptions. We design the entrance, lighting and décor
+            to suit the occasion and the people gathering there.
           </p>
           <Link className="button button-dark" href="/#moments">
             View our portfolio <ArrowRight />
           </Link>
         </div>
-        <div className="featured-gallery" aria-label="A selection of wedding celebrations" data-reveal="image" style={stagger(1)}>
-          <div className="gallery-photo gallery-main" role="img" aria-label="OP Trident 2026 entrance and red carpet" />
-          <div className="gallery-photo gallery-side-one" role="img" aria-label="OP Trident 2026 illuminated stage entrance" />
-          <div className="gallery-photo gallery-side-two" role="img" aria-label="OP Trident 2026 branded event backdrop" />
+        <div className="featured-gallery" aria-label="Naval event entrance and photo booths" data-reveal="image" style={stagger(1)}>
+          <div className="gallery-photo gallery-main">
+            <Image
+              src="/images/trident-entrance.webp"
+              alt="Palm-lined red carpet at the OP Trident Nite 2026 entrance"
+              fill
+              sizes="(max-width: 640px) 88vw, (max-width: 800px) 51vw, (max-width: 1364px) 30vw, 374px"
+            />
+          </div>
+          <div className="gallery-photo">
+            <Image
+              src="/images/sahara-milan.webp"
+              alt="Floral photo booth for Annual Sahara Milan 2026, Eastern Region"
+              fill
+              sizes="(max-width: 640px) 88vw, (max-width: 800px) 38vw, (max-width: 1364px) 22vw, 277px"
+            />
+          </div>
+          <div className="gallery-photo">
+            <Image
+              src="/images/nautical-booth.webp"
+              alt="Nautical photo booth with a white scooter, sailing ship and lighthouse"
+              fill
+              sizes="(max-width: 640px) 88vw, (max-width: 800px) 38vw, (max-width: 1364px) 22vw, 277px"
+            />
+          </div>
         </div>
       </section>
 
       <section className="moments-section" id="moments">
         <div className="section-title" data-reveal>
-          <p className="eyebrow">THE LITTLE THINGS</p>
-          <h2>Moments, <em>kept close</em></h2>
+          <p className="eyebrow">EVENT PORTFOLIO</p>
+          <h2>Stages, spaces <em>and celebrations</em></h2>
         </div>
         <div className="moments-grid">
           {moments.map((m, i) => (
@@ -169,13 +194,23 @@ export default function Home() {
               className={`moment ${m.cls}`}
               role="img"
               aria-label={m.alt}
-              key={m.id}
+              key={m.src}
               data-reveal="image"
               style={stagger(i % 4)}
             >
-              <div
+              <Image
                 className="moment-img"
-                style={{ backgroundImage: `url(https://images.unsplash.com/${m.id}?auto=format&fit=crop&w=900&q=80)` }}
+                src={m.src}
+                alt=""
+                fill
+                quality={90}
+                sizes={
+                  m.cls === "moment-a" || m.cls === "moment-h"
+                    ? "(max-width: 520px) 88vw, (max-width: 1364px) 44vw, 600px"
+                    : m.cls === "moment-f"
+                      ? "(max-width: 1364px) 44vw, 600px"
+                      : "(max-width: 520px) 44vw, (max-width: 1364px) 22vw, 300px"
+                }
               />
             </div>
           ))}
@@ -186,10 +221,9 @@ export default function Home() {
         <p className="eyebrow">THE SHORT VERSION</p>
         <span className="quote-mark" aria-hidden="true">“</span>
         <blockquote>
-          We won&apos;t plan our idea of a perfect wedding. We&apos;ll help you make
-          yours, then make sure you&apos;re there for every minute of it.
+          The best time to spot a blocked sightline, a long queue or a missed lighting cue is before the doors open. That’s why we walk through the event from a guest’s point of view.
         </blockquote>
-        <p className="quote-credit">YASH3EVENTS <span>·</span> INDEPENDENT PLANNERS</p>
+        <p className="quote-credit">YASH3EVENTS <span>·</span> EVENT MANAGEMENT</p>
       </section>
 
       <section className="faq-section" id="faq">
@@ -210,11 +244,10 @@ export default function Home() {
       <section className="contact-section">
         <div className="contact-image" role="img" aria-label="A bride and groom sharing a quiet moment on their wedding day" data-reveal="image" />
         <div className="contact-copy" data-reveal style={stagger(1)}>
-          <p className="eyebrow">NO BIG PITCH. JUST A CHAT.</p>
-          <h2>So, what are<br /><em>you dreaming up?</em></h2>
+          <p className="eyebrow">GET IN TOUCH</p>
+          <h2>What are you<br /><em>planning?</em></h2>
           <p>
-            Tell us what you know so far, even if it&apos;s only a date and a
-            feeling. We&apos;ll take it from there, together.
+            Share your event type, preferred date and expected attendance. We can help you choose a venue, plan the setup and work out a budget.
           </p>
           <Link className="button button-dark" href="/contact">
             Get in touch <ArrowRight />

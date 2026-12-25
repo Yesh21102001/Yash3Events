@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { WhatsAppIcon } from "./Icons";
-import { waLink } from "../_lib/site";
+import { ENQUIRY_MESSAGE, waLink } from "../_lib/site";
 import { services } from "../_lib/content";
 
 export default function ContactForm() {
@@ -13,9 +13,9 @@ export default function ContactForm() {
     const f = new FormData(e.currentTarget);
     const get = (k: string) => String(f.get(k) ?? "").trim();
     const lines = [
-      "Hello Yash3Events, we'd love to chat about our wedding.",
+      ENQUIRY_MESSAGE,
       "",
-      `Names: ${get("names")}`,
+      `Name: ${get("names")}`,
       get("date") ? `Date: ${get("date")}` : "",
       get("venue") ? `Location / venue: ${get("venue")}` : "",
       get("service") ? `Interested in: ${get("service")}` : "",
@@ -30,19 +30,19 @@ export default function ContactForm() {
     <form className="contact-form" onSubmit={onSubmit}>
       <div className="form-grid">
         <div className="field">
-          <label htmlFor="names">Your names</label>
-          <input id="names" name="names" type="text" autoComplete="name" required placeholder="e.g. Sam & Alex" />
+          <label htmlFor="names">Your name</label>
+          <input id="names" name="names" type="text" autoComplete="name" required placeholder="e.g. Priya Rao" />
         </div>
         <div className="field">
-          <label htmlFor="date">Wedding date</label>
+          <label htmlFor="date">Event date</label>
           <input id="date" name="date" type="text" placeholder="Or a rough idea, e.g. June 2027" />
         </div>
         <div className="field">
           <label htmlFor="venue">Location or venue</label>
-          <input id="venue" name="venue" type="text" placeholder="Where are you dreaming of?" />
+          <input id="venue" name="venue" type="text" placeholder="City or venue name" />
         </div>
         <div className="field">
-          <label htmlFor="service">Help you need</label>
+          <label htmlFor="service">Service of interest</label>
           <select id="service" name="service" defaultValue="">
             <option value="">Not sure yet</option>
             {services.map((service) => (
@@ -51,8 +51,8 @@ export default function ContactForm() {
           </select>
         </div>
         <div className="field field-wide">
-          <label htmlFor="message">Tell us a little</label>
-          <textarea id="message" name="message" rows={5} required placeholder="Even a date and a feeling is enough." />
+          <label htmlFor="message">Event details</label>
+          <textarea id="message" name="message" rows={5} required placeholder="Tell us about your event, expected attendance and the support you need." />
         </div>
       </div>
       <button className="button button-whatsapp" type="submit">
