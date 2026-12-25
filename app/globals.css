@@ -627,7 +627,7 @@ em {
 
 .service-card {
   position: relative;
-  min-height: 440px;
+  min-height: 360px;
   display: flex;
   align-items: flex-end;
   padding: var(--space-4);
@@ -644,18 +644,20 @@ em {
   z-index: 0;
   background-position: center;
   background-size: cover;
+  filter: contrast(1.08) saturate(1.06);
   transition: transform 1.4s var(--ease-out);
 }
 
 .service-card:hover .service-bg {
-  transform: scale(1.07);
+  transform: scale(1.025);
 }
 
 .service-card::before {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(0deg, rgba(28, 24, 21, 0.8), rgba(28, 24, 21, 0.05) 70%);
+  background: linear-gradient(0deg, rgb(12 10 9 / 90%), rgb(12 10 9 / 65%) 32%, transparent 68%),
+    radial-gradient(ellipse 110px 90px at top left, rgb(0 0 0 / 60%), transparent);
   content: "";
   transition: background var(--ease);
 }
@@ -670,9 +672,9 @@ em {
   margin-top: var(--space-5);
 }
 
-.svc-conferences { background-image: url("/images/service-conferences.webp"); }
-.svc-concerts { background-image: url("/images/service-concerts.webp"); }
-.svc-infrastructure { background-image: url("/images/service-infrastructure.webp"); }
+.svc-conferences { background-image: url("/images/service-conferences.webp"); background-position: 39% top; }
+.svc-concerts { background-image: url("/images/service-concerts.webp"); background-position: 44% top; }
+.svc-infrastructure { background-image: url("/images/service-infrastructure.webp"); background-position: 66% top; }
 .svc-product-launches { background-image: url("/images/service-product-launches.webp"); }
 .svc-entertainment { background-image: url("/images/service-entertainment.webp"); }
 .svc-live-concerts { background-image: url("/images/service-live-concerts.webp"); }
@@ -1695,7 +1697,8 @@ html.lenis body {
   .split { gap: var(--space-5); }
   .contact-layout { gap: var(--space-5); }
   .main-nav { gap: var(--space-3); }
-  .service-card { min-height: 380px; padding: var(--space-3); }
+  .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .service-card { padding: var(--space-3); }
   .promise-grid { grid-template-columns: repeat(2, 1fr); row-gap: var(--space-5); }
   .process-grid { grid-template-columns: repeat(2, 1fr); }
   .naval-grid { gap: var(--space-3); }
@@ -1725,7 +1728,7 @@ html.lenis body {
   .naval-section { padding-top: var(--space-6); padding-bottom: var(--space-6); }
   .naval-grid { grid-template-columns: 1fr; gap: var(--space-5); }
   .naval-photo { aspect-ratio: 4 / 3; }
-  .service-card { min-height: 360px; }
+  .service-card { min-height: clamp(320px, 64vw, 440px); }
 
   .featured-section { grid-template-columns: 1fr; }
   .split, .contact-layout { grid-template-columns: 1fr; }
