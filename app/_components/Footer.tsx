@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import { FacebookIcon, InstagramIcon } from "./Icons";
-import { COPYRIGHT_YEAR, EMAIL, PHONE_NUMBERS } from "../_lib/site";
+import { COPYRIGHT_YEAR, EMAIL, FULL_ADDRESS, INSTAGRAM_URL, PHONE_NUMBERS } from "../_lib/site";
 
 export default function Footer() {
   return (
@@ -19,11 +19,11 @@ export default function Footer() {
       </div>
       <div className="footer-column">
         <h2>Services</h2>
-        <Link href="/services">Conferences &amp; product launches</Link>
-        <Link href="/services">Concerts &amp; entertainment</Link>
-        <Link href="/services">Exhibitions &amp; promotions</Link>
-        <Link href="/services">Sangeeth &amp; weddings</Link>
-        <Link href="/services">Birthdays &amp; parties</Link>
+        <Link href="/services/conferences">Conferences &amp; product launches</Link>
+        <Link href="/services/concerts">Concerts &amp; entertainment</Link>
+        <Link href="/services/exhibitions">Exhibitions &amp; promotions</Link>
+        <Link href="/services/wedding-planners">Sangeeth &amp; weddings</Link>
+        <Link href="/services/birthday-parties">Birthdays &amp; parties</Link>
       </div>
       <div className="footer-column footer-contact">
         <h2>Get in touch</h2>
@@ -31,9 +31,10 @@ export default function Footer() {
         {PHONE_NUMBERS.slice(0, 1).map((phone) => (
           <a href={phone.href} key={phone.display}>{phone.display}</a>
         ))}
+        <span>{FULL_ADDRESS}</span>
         <div className="social-links">
           <a
-            href="https://www.instagram.com/yash3events.official?utm_source=qr&gwpx=MTNodXp0MHhsdXpqMg%3D%3D"
+            href={INSTAGRAM_URL}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"

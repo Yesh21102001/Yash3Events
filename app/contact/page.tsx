@@ -1,17 +1,22 @@
 import type { Metadata } from "next";
 import { Fragment } from "react";
+import JsonLd from "../_components/JsonLd";
+import { breadcrumbs, pageMetadata } from "../_lib/seo";
 import ContactForm from "../_components/ContactForm";
 import { faqs } from "../_lib/content";
-import { EMAIL, ENQUIRY_MESSAGE, PHONE_NUMBERS, stagger, waLink } from "../_lib/site";
+import { EMAIL, ENQUIRY_MESSAGE, FULL_ADDRESS, PHONE_NUMBERS, stagger, waLink } from "../_lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact | Yash3Events",
-  description: "Tell us about your event. Message us on WhatsApp, email or phone.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Contact Event Planners in Visakhapatnam | Yash3Events",
+  description:
+    "Contact Yash3Events in Madhuravada, Visakhapatnam. Message us on WhatsApp, email or call 9390333310 about your event.",
+  path: "/contact",
+});
 
 export default function Contact() {
   return (
     <>
+      <JsonLd data={breadcrumbs([{ name: "Contact", path: "/contact" }])} />
       <section className="page-hero">
         <p className="eyebrow" data-reveal>CONTACT</p>
         <h1 data-reveal style={stagger(1)}>Tell us about <em>your event.</em></h1>
@@ -48,7 +53,7 @@ export default function Contact() {
               </li>
               <li>
                 <span>Address</span>
-                Kothapalem S.No_107, p kothapalem, Madhuravada, Andhra Pradesh 530048
+                {FULL_ADDRESS}
               </li>
             </ul>
           </aside>

@@ -642,8 +642,7 @@ em {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background-position: center;
-  background-size: cover;
+  object-fit: cover;
   filter: contrast(1.08) saturate(1.06);
   transition: transform 1.4s var(--ease-out);
 }
@@ -672,18 +671,9 @@ em {
   margin-top: var(--space-5);
 }
 
-.svc-conferences { background-image: url("/images/service-conferences.webp"); background-position: 39% top; }
-.svc-concerts { background-image: url("/images/service-concerts.webp"); background-position: 44% top; }
-.svc-infrastructure { background-image: url("/images/service-infrastructure.webp"); background-position: 66% top; }
-.svc-product-launches { background-image: url("/images/service-product-launches.webp"); }
-.svc-entertainment { background-image: url("/images/service-entertainment.webp"); }
-.svc-live-concerts { background-image: url("/images/service-live-concerts.webp"); }
-.svc-exhibitions { background-image: url("/images/service-exhibitions.webp"); }
-.svc-promotional { background-image: url("/images/service-promotional.webp"); }
-.svc-get-together { background-image: url("/images/service-get-together.webp"); }
-.svc-birthday { background-image: url("/images/service-birthday.webp"); }
-.svc-weddings { background-image: url("/images/service-weddings.webp"); }
-.svc-artist-management { background-image: url("/images/service-artist-management.webp"); }
+.svc-conferences { object-position: 39% top; }
+.svc-concerts { object-position: 44% top; }
+.svc-infrastructure { object-position: 66% top; }
 
 .service-number,
 .service-copy {
@@ -882,7 +872,8 @@ em {
 
 .contact-image {
   min-height: 520px;
-  background: url("/images/portfolio-reception.webp") center 42% / cover;
+  position: relative;
+  overflow: hidden;
 }
 
 .contact-copy {
@@ -1054,7 +1045,7 @@ em {
 
 .naval-photo {
   overflow: hidden;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 4 / 3;
   margin-bottom: var(--space-3);
   border-radius: var(--radius);
   background: #1d3550;
@@ -1811,4 +1802,51 @@ html.lenis body {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+}
+
+/* Service landing pages */
+.split-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.contact-image img {
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.split-media img,
+.hero-arch .hero-slide {
+  object-fit: cover;
+}
+
+.include-list {
+  margin: 0 0 var(--space-4);
+  padding-left: 1.2em;
+  list-style: disc;
+  line-height: 2;
+}
+
+.related-services {
+  padding: 0 var(--gutter) var(--space-6);
+  text-align: center;
+}
+
+.related-services h2 {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-lg);
+}
+
+.related-services ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.related-services a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }

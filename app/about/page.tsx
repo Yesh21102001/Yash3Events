@@ -3,22 +3,26 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "../_components/Icons";
 import { promises, steps } from "../_lib/content";
+import JsonLd from "../_components/JsonLd";
+import { breadcrumbs, pageMetadata } from "../_lib/seo";
 import { stagger } from "../_lib/site";
 
-export const metadata: Metadata = {
-  title: "About us | Yash3Events",
+export const metadata: Metadata = pageMetadata({
+  title: "About Our Event Team in Visakhapatnam | Yash3Events",
   description:
-    "Meet the team behind Yash3Events and see how we plan conferences, live shows, exhibitions and family celebrations.",
-};
+    "See how Yash3Events, based in Madhuravada, Visakhapatnam, plans conferences, live shows, exhibitions and family celebrations.",
+  path: "/about",
+});
 
 export default function About() {
   return (
     <>
+      <JsonLd data={breadcrumbs([{ name: "About us", path: "/about" }])} />
       <section className="page-hero">
         <p className="eyebrow" data-reveal>ABOUT US</p>
         <h1 data-reveal style={stagger(1)}>One team, <em>many kinds of events.</em></h1>
         <p className="lede" data-reveal style={stagger(2)}>
-          We work with businesses, performers, naval communities and families to plan events and manage production on site.
+          Based in Visakhapatnam, we work with businesses, performers, naval communities and families to plan events and manage production on site.
         </p>
       </section>
 

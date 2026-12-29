@@ -7,6 +7,17 @@ import type { CSSProperties } from "react";
  */
 export const WHATSAPP_NUMBER = "919390333310";
 
+export const SITE_NAME = "Yash3Events";
+export const ADDRESS = {
+  street: "Kothapalem S.No_107, P Kothapalem, Madhuravada",
+  city: "Visakhapatnam",
+  region: "Andhra Pradesh",
+  postalCode: "530048",
+  country: "IN",
+};
+export const FULL_ADDRESS = `${ADDRESS.street}, ${ADDRESS.city}, ${ADDRESS.region} ${ADDRESS.postalCode}`;
+export const INSTAGRAM_URL = "https://www.instagram.com/yash3events.official";
+
 export const COPYRIGHT_YEAR = 2026;
 export const EMAIL = "yash3events@gmail.com";
 export const PHONE_NUMBERS = [

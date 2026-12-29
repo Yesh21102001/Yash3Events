@@ -1,9 +1,29 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "./_components/Icons";
+import JsonLd from "./_components/JsonLd";
 import ServiceGrid from "./_components/ServiceGrid";
 import { faqs, moments, promises, services, steps } from "./_lib/content";
+import { pageMetadata } from "./_lib/seo";
 import { stagger } from "./_lib/site";
+
+export const metadata: Metadata = pageMetadata({
+  title: "Event Management Company in Visakhapatnam | Yash3Events",
+  description:
+    "Yash3Events is a Visakhapatnam (Vizag) event management company for conferences, exhibitions, concerts, product launches, naval events and weddings.",
+  path: "/",
+});
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
 
 const heroSlides = ["portfolio-suryodaya-entrance", "led-entrance", "gold-reception", "portfolio-stage"];
 
@@ -12,16 +32,17 @@ const marquee = services.map((service) => service.name);
 export default function Home() {
   return (
     <>
+      <JsonLd data={faqSchema} />
       <section className="hero" id="home">
         <div className="hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">Event management &amp; production</p>
+            <p className="eyebrow">Event management company in Visakhapatnam</p>
             <h1>
               <span className="line"><span>Your event,</span></span>
               <span className="line"><span><em>start to finish.</em></span></span>
             </h1>
             <p className="hero-description">
-              We plan conferences, exhibitions, concerts and celebrations. Our team handles everything from venue layouts and stage lighting to artist bookings and guest arrivals.
+              We plan conferences, exhibitions, concerts and celebrations in Vizag. Our team handles everything from venue layouts and stage lighting to artist bookings and guest arrivals.
             </p>
             <div className="hero-actions">
               <Link className="button button-dark" href="/contact">
@@ -35,11 +56,16 @@ export default function Home() {
 
           <div className="hero-visual">
             <div className="hero-arch" role="img" aria-label="Suryodaya entrance, LED tunnel, reception tables and concert stage">
-              {heroSlides.map((id) => (
-                <div
+              {heroSlides.map((id, index) => (
+                <Image
                   className="hero-slide"
                   key={id}
-                  style={{ backgroundImage: `url(/images/${id}.webp)` }}
+                  src={`/images/${id}.webp`}
+                  alt=""
+                  fill
+                  sizes="(max-width: 900px) 400px, 50vw"
+                  loading={index === 0 ? "eager" : "lazy"}
+                  fetchPriority={index === 0 ? "high" : "auto"}
                 />
               ))}
             </div>
@@ -192,8 +218,6 @@ export default function Home() {
           {moments.map((m, i) => (
             <div
               className={`moment ${m.cls}`}
-              role="img"
-              aria-label={m.alt}
               key={m.src}
               data-reveal="image"
               style={stagger(i % 4)}
@@ -201,7 +225,7 @@ export default function Home() {
               <Image
                 className="moment-img"
                 src={m.src}
-                alt=""
+                alt={m.alt}
                 fill
                 quality={90}
                 sizes={
@@ -242,7 +266,14 @@ export default function Home() {
       </section>
 
       <section className="contact-section">
-        <div className="contact-image" role="img" aria-label="A decorated banquet hall set up for an event" data-reveal="image" />
+        <div className="contact-image" data-reveal="image">
+          <Image
+            src="/images/portfolio-reception.webp"
+            alt="A decorated banquet hall set up for an event"
+            fill
+            sizes="(max-width: 800px) 100vw, 50vw"
+          />
+        </div>
         <div className="contact-copy" data-reveal style={stagger(1)}>
           <p className="eyebrow">GET IN TOUCH</p>
           <h2>What are you<br /><em>planning?</em></h2>
