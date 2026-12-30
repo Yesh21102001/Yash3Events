@@ -51,8 +51,8 @@ export const servicePages = [
   {
     slug: "entertainment",
     name: "Entertainment",
-    image: "service-entertainment",
-    alt: "Lit stage facing rows of dressed chairs under a draped canopy",
+    image: "portfolio-auditorium",
+    alt: "Auditorium stage facing rows of dressed chairs",
     title: "Event Entertainment and Performers in Visakhapatnam",
     description: "Book performers, acts and shows for corporate events and private parties in Visakhapatnam through Yash3Events.",
     heading: "Entertainment for your event",

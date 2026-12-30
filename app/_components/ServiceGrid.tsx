@@ -22,7 +22,7 @@ export default function ServiceGrid({ limit }: { limit?: number }) {
         >
           <Image
             className={`service-bg ${service.image}`}
-            src={`/images/${service.image.replace("svc-", "service-")}.webp`}
+            src={`/images/${service.image.startsWith("svc-") ? service.image.replace("svc-", "service-") : service.image}.webp`}
             alt=""
             fill
             sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 420px"

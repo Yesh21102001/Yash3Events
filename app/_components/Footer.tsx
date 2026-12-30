@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
-import { FacebookIcon, InstagramIcon } from "./Icons";
+import { FacebookIcon, InstagramIcon, YouTubeIcon } from "./Icons";
 import { COPYRIGHT_YEAR, EMAIL, FULL_ADDRESS, INSTAGRAM_URL, PHONE_NUMBERS } from "../_lib/site";
 
 export default function Footer() {
@@ -49,11 +49,19 @@ export default function Footer() {
           >
             <FacebookIcon />
           </a>
+          <a
+            href="https://youtube.com/@madhavaraotamada4714?si=-TAL10XQPoFffCE-"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <YouTubeIcon />
+          </a>
         </div>
       </div>
       <div className="footer-bottom">
         <span>
-          © Yash3Events {COPYRIGHT_YEAR} | Design and developed by{" "}
+          © Yash3Events {COPYRIGHT_YEAR} | Designed and developed by{" "}
           <a className="footer-credit" href="https://hosthive.online" target="_blank" rel="noopener noreferrer">Host Hive</a>
         </span>
       </div>

@@ -22,12 +22,12 @@ export const services = [
   {
     name: "Entertainment",
     detail: "Performers, shows and acts that keep every guest engaged.",
-    image: "svc-entertainment",
+    image: "portfolio-auditorium",
   },
   {
     name: "Live Concerts",
     detail: "End-to-end live music production, from booking to the final encore.",
-    image: "svc-live-concerts",
+    image: "portfolio-stage",
   },
   {
     name: "Exhibitions",
